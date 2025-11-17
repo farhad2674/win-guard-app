@@ -1,0 +1,5 @@
+{
+  "name": "Trade Journal AI Dashboard",
+  "description": "A trading journal dashboard with deep analytics, AI insights, and integrations with Telegram, MetaTrader 5 (MT5), Google Sheets, and n8n.",
+  "requestFramePermissions": []
+}
